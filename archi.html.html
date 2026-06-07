@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <!-- ==========================================
+       META INFORMACIÓN Y CONFIGURACIÓN
+  ========================================== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="ArchiDigital La Paz - Especialistas en digitalización documental, gestión de archivos y automatización de bibliotecas en Bolivia." />
+  <meta name="author" content="ArchiDigital La Paz" />
+  <title>ArchiDigital La Paz | Gestión Documental Inteligente</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <!-- Hoja de estilos personalizada -->
+  <link rel="stylesheet" href="archi.css" />
+</head>
+
+<body>
+
+  <!-- ==========================================
+       HEADER — BARRA DE NAVEGACIÓN PRINCIPAL
+  ========================================== -->
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+      <div class="container">
+
+        <!-- Logo / Marca -->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+          <div class="brand-icon">
+            <i class="bi bi-archive-fill"></i>
+          </div>
+          <div>
+            <span class="brand-name">ArchiDigital</span>
+            <span class="brand-sub">La Paz</span>
+          </div>
+        </a>
+
+        <!-- Botón hamburguesa para móvil -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+          aria-controls="navbarContent" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menú de navegación -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <!-- Menú interno (enlaces a secciones) -->
+          <ul class="navbar-nav mx-auto gap-1">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#catalogo">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+
+          <!-- Redes sociales (enlaces externos) -->
+          <div class="d-flex align-items-center gap-2 social-nav">
+            <!-- Facebook externo -->
+            <a href="https://www.facebook.com/share/1Ched3Zf1r/" target="_blank" rel="noopener noreferrer" class="social-link"
+              aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <!-- Instagram externo -->
+            <a href="https://www.instagram.com/jimena._.mq?igsh=MWdvdXV5ZmQ2YzdlZg==" target="_blank" rel="noopener noreferrer" class="social-link"
+              aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <!-- WhatsApp externo -->
+            <a href="https://wa.me/59172540164" target="_blank" rel="noopener noreferrer" class="social-link whatsapp"
+              aria-label="WhatsApp">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==========================================
+       MAIN — CONTENIDO PRINCIPAL
+  ========================================== -->
+  <main>
+
+    <!-- ==========================================
+         SECCIÓN 1: HERO / PORTADA
+    ========================================== -->
+    <section id="inicio" class="hero-section">
+      <!-- Fondo decorativo con capas -->
+      <div class="hero-bg-layer"></div>
+      <div class="hero-grid-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="row align-items-center min-vh-100">
+
+          <!-- Texto principal -->
+          <div class="col-lg-7 col-md-12 hero-text-col">
+            <div class="hero-badge">
+              <i class="bi bi-shield-check-fill me-2"></i>Empresa Certificada · La Paz, Bolivia
+            </div>
+            <h1 class="hero-title">
+              Transformamos documentos en
+              <span class="hero-accent">información accesible</span>
+              para el futuro
+            </h1>
+            <p class="hero-desc">
+              Especialistas en digitalización de archivos históricos, gestión documental y
+              automatización de bibliotecas en toda Bolivia. Modernizamos el patrimonio
+              informativo de instituciones públicas y privadas.
+            </p>
+            <div class="hero-actions d-flex flex-wrap gap-3">
+              <a href="#contacto" class="btn btn-hero-primary">
+                <i class="bi bi-send-fill me-2"></i>Solicitar Cotización
+              </a>
+              <a href="#servicios" class="btn btn-hero-outline">
+                Ver Servicios <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+            </div>
+            <!-- Estadísticas rápidas -->
+            <div class="hero-stats d-flex flex-wrap gap-4 mt-5">
+              <div class="stat-item">
+                <span class="stat-num">+500</span>
+                <span class="stat-label">Proyectos</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num">+120</span>
+                <span class="stat-label">Instituciones</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num">10+</span>
+                <span class="stat-label">Años de exp.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Imagen / Ilustración hero -->
+          <div class="col-lg-5 d-none d-lg-flex justify-content-center align-items-center">
+            <div class="hero-visual">
+              <!-- Tarjeta flotante decorativa -->
+              <div class="float-card float-card-1">
+                <i class="bi bi-file-earmark-check-fill text-success"></i>
+                <span>Documento digitalizado</span>
+              </div>
+              <div class="hero-img-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=480&q=80"
+                  alt="Biblioteca con estantes de archivos históricos siendo digitalizados"
+                  class="hero-img img-fluid" />
+              </div>
+              <div class="float-card float-card-2">
+                <i class="bi bi-cloud-upload-fill text-primary"></i>
+                <span>Respaldo en la nube</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Ola inferior decorativa -->
+      <div class="hero-wave">
+        <svg viewBox="0 0 1440 100" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+          <path d="M0,40 C360,100 1080,0 1440,60 L1440,100 L0,100 Z" fill="#f4f7f6" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN 2: SERVICIOS
+    ========================================== -->
+    <section id="servicios" class="services-section py-6">
+      <div class="container">
+
+        <!-- Encabezado de sección -->
+        <div class="section-header text-center mb-5">
+          <span class="section-badge">Nuestros Servicios</span>
+          <h2 class="section-title">Soluciones documentales <br />de alto nivel</h2>
+          <p class="section-desc">
+            Ofrecemos una gama completa de servicios para modernizar la gestión de información
+            en bibliotecas, archivos, universidades e instituciones.
+          </p>
+        </div>
+
+        <!-- Tarjetas de servicios -->
+        <div class="row g-4">
+
+          <!-- Servicio 1: Digitalización -->
+          <article class="col-lg-4 col-md-6">
+            <div class="service-card h-100">
+              <div class="service-icon-wrap">
+                <i class="bi bi-scanner"></i>
+              </div>
+              <h3 class="service-title">Digitalización Documental</h3>
+              <p class="service-desc">
+                Conversión profesional de documentos físicos a formato digital de alta resolución,
+                garantizando fidelidad y accesibilidad permanente.
+              </p>
+              <ul class="service-features">
+                <li><i class="bi bi-check2-circle"></i> Escaneo HD y 4K</li>
+                <li><i class="bi bi-check2-circle"></i> Reconocimiento OCR</li>
+                <li><i class="bi bi-check2-circle"></i> Formatos PDF/A, TIFF, JPG</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Servicio 2: Gestión de archivos -->
+          <article class="col-lg-4 col-md-6">
+            <div class="service-card h-100">
+              <div class="service-icon-wrap">
+                <i class="bi bi-folder2-open"></i>
+              </div>
+              <h3 class="service-title">Gestión de Archivos</h3>
+              <p class="service-desc">
+                Organización profesional e integral de archivos institucionales físicos y digitales
+                bajo normas archivísticas internacionales.
+              </p>
+              <ul class="service-features">
+                <li><i class="bi bi-check2-circle"></i> Clasificación ISAD(G)</li>
+                <li><i class="bi bi-check2-circle"></i> Inventarios documentales</li>
+                <li><i class="bi bi-check2-circle"></i> Políticas de retención</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Servicio 3: Catalogación -->
+          <article class="col-lg-4 col-md-6">
+            <div class="service-card h-100">
+              <div class="service-icon-wrap">
+                <i class="bi bi-bookmarks-fill"></i>
+              </div>
+              <h3 class="service-title">Catalogación Bibliográfica</h3>
+              <p class="service-desc">
+                Clasificación y descripción técnica de recursos bibliográficos bajo normas
+                MARC21, RDA y estándares internacionales de bibliotecología.
+              </p>
+              <ul class="service-features">
+                <li><i class="bi bi-check2-circle"></i> Normas MARC 21 / RDA</li>
+                <li><i class="bi bi-check2-circle"></i> Clasificación Dewey / LC</li>
+                <li><i class="bi bi-check2-circle"></i> OPAC y catálogos digitales</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Servicio 4: Automatización -->
+          <article class="col-lg-4 col-md-6">
+            <div class="service-card h-100 service-card--accent">
+              <div class="service-icon-wrap">
+                <i class="bi bi-cpu-fill"></i>
+              </div>
+              <h3 class="service-title">Automatización de Bibliotecas</h3>
+              <p class="service-desc">
+                Implementación de sistemas modernos de gestión bibliotecaria (ILS/LMS)
+                con módulos de circulación, catálogo y estadísticas.
+              </p>
+              <ul class="service-features">
+                <li><i class="bi bi-check2-circle"></i> Koha, PMB, Biblivre</li>
+                <li><i class="bi bi-check2-circle"></i> Capacitación del personal</li>
+                <li><i class="bi bi-check2-circle"></i> Soporte técnico continuo</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Servicio 5: Conservación -->
+          <article class="col-lg-4 col-md-6">
+            <div class="service-card h-100">
+              <div class="service-icon-wrap">
+                <i class="bi bi-shield-lock-fill"></i>
+              </div>
+              <h3 class="service-title">Conservación Documental</h3>
+              <p class="service-desc">
+                Protección y preservación de documentos históricos mediante técnicas
+                especializadas de restauración, foliación y desinfección.
+              </p>
+              <ul class="service-features">
+                <li><i class="bi bi-check2-circle"></i> Restauración de documentos</li>
+                <li><i class="bi bi-check2-circle"></i> Control ambiental</li>
+                <li><i class="bi bi-check2-circle"></i> Preservación digital</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Servicio 6: Capacitación -->
+          <article class="col-lg-4 col-md-6">
+            <div class="service-card h-100">
+              <div class="service-icon-wrap">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <h3 class="service-title">Capacitación Institucional</h3>
+              <p class="service-desc">
+                Cursos presenciales y virtuales, talleres y asesorías especializadas
+                para personal archivístico y bibliotecario.
+              </p>
+              <ul class="service-features">
+                <li><i class="bi bi-check2-circle"></i> Cursos certificados</li>
+                <li><i class="bi bi-check2-circle"></i> Talleres prácticos</li>
+                <li><i class="bi bi-check2-circle"></i> Consultoría in-situ</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN 3: CATÁLOGO / TABLA DE PRECIOS
+    ========================================== -->
+    <section id="catalogo" class="catalog-section py-6">
+      <div class="container">
+
+        <div class="section-header text-center mb-5">
+          <span class="section-badge section-badge--light">Catálogo de Precios</span>
+          <h2 class="section-title">Tarifas transparentes <br />y accesibles</h2>
+          <p class="section-desc">
+            Precios referenciales en bolivianos (Bs.). Solicita una cotización personalizada
+            según el volumen y características de tu proyecto.
+          </p>
+        </div>
+
+        <!-- Tabla de precios -->
+        <div class="row justify-content-center">
+          <div class="col-lg-8 col-md-10">
+            <div class="price-table-wrapper">
+              <table class="table price-table">
+                <thead>
+                  <tr>
+                    <th scope="col">
+                      <i class="bi bi-file-text me-2"></i>Servicio
+                    </th>
+                    <th scope="col" class="text-end">
+                      <i class="bi bi-tag me-2"></i>Precio Referencial
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <i class="bi bi-scanner me-2 text-primary"></i>
+                      Digitalización básica
+                    </td>
+                    <td class="text-end price-cell">
+                      <span class="price-amount">Bs. 150</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <i class="bi bi-folder2-open me-2 text-success"></i>
+                      Organización de archivos
+                    </td>
+                    <td class="text-end price-cell">
+                      <span class="price-amount">Bs. 300</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <i class="bi bi-bookmarks-fill me-2 text-primary"></i>
+                      Catalogación bibliográfica
+                    </td>
+                    <td class="text-end price-cell">
+                      <span class="price-amount">Bs. 250</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <i class="bi bi-cpu-fill me-2 text-success"></i>
+                      Automatización bibliotecaria
+                    </td>
+                    <td class="text-end price-cell">
+                      <span class="price-amount">Bs. 600</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <i class="bi bi-shield-lock-fill me-2 text-primary"></i>
+                      Conservación documental
+                    </td>
+                    <td class="text-end price-cell">
+                      <span class="price-amount">Bs. 400</span>
+                    </td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td colspan="2" class="price-footer-note">
+                      <i class="bi bi-info-circle me-2"></i>
+                      Los precios son referenciales. Contáctanos para una cotización personalizada
+                      según el volumen y complejidad de tu proyecto.
+                    </td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Galería de imágenes -->
+        <div class="section-header text-center mt-6 mb-4">
+          <span class="section-badge">Galería</span>
+          <h2 class="section-title">Nuestro trabajo <br />en imágenes</h2>
+        </div>
+
+        <div class="row g-3 gallery-grid">
+          <!-- Imagen 1 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=600&q=80"
+                alt="Biblioteca universitaria con grandes estantes de libros históricos"
+                class="img-fluid gallery-img" />
+              <div class="gallery-overlay">
+                <i class="bi bi-zoom-in"></i>
+                <span>Biblioteca universitaria</span>
+              </div>
+            </div>
+          </div>
+          <!-- Imagen 2 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1601645191163-3fc0d5d64e35?w=600&q=80"
+                alt="Archivo histórico con documentos coloniales organizados en cajas"
+                class="img-fluid gallery-img" />
+              <div class="gallery-overlay">
+                <i class="bi bi-zoom-in"></i>
+                <span>Archivos históricos</span>
+              </div>
+            </div>
+          </div>
+          <!-- Imagen 3 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=600&q=80"
+                alt="Escáner profesional digitalizando documentos en alta resolución"
+                class="img-fluid gallery-img" />
+              <div class="gallery-overlay">
+                <i class="bi bi-zoom-in"></i>
+                <span>Digitalización profesional</span>
+              </div>
+            </div>
+          </div>
+          <!-- Imagen 4 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1532153975070-2e9ab71f1b14?w=600&q=80"
+                alt="Gestión documental digital en pantalla de computadora"
+                class="img-fluid gallery-img" />
+              <div class="gallery-overlay">
+                <i class="bi bi-zoom-in"></i>
+                <span>Gestión documental</span>
+              </div>
+            </div> <br> 
+            <p> Conoce un poco mas de nosotros "descarga el pdf"</p>   
+            <a href="img/Archivistica_Digitalizacion_Bibliotecas.pdf" download>
+          <button>Descargar PDF</button>
+            </a>
+            <!DOCTYPE html>
+
+    <div class="contenedor">
+        <h2>Conoce más sobre Archivística</h2>
+
+        <a href="https://youtu.be/urhSDBpzw6Y?si=yTuY3Qn8XoLEhFtn" target="_blank">
+            <button class="btn-youtube">▶ Ver video de YouTube</button>
+        </a>
+    </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN 4: NOSOTROS
+    ========================================== -->
+    <section id="nosotros" class="about-section py-6">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <!-- Imagen / Visual -->
+          <div class="col-lg-5">
+            <div class="about-visual">
+              <img
+                src="img/medical-records_1024x1024.webp"
+                alt="Equipo de ArchiDigital trabajando en gestión documental"
+                class="img-fluid about-img" />
+              <!-- Tarjeta de logro superpuesta -->
+              <div class="about-badge-card">
+                <i class="bi bi-award-fill"></i>
+                <div>
+                  <strong>Empresa Líder</strong>
+                  <small>en Bolivia desde 2014</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Texto -->
+          <div class="col-lg-7">
+            <span class="section-badge">Quiénes somos</span>
+            <h2 class="section-title mt-2">ArchiDigital La Paz</h2>
+
+            <!-- Historia -->
+            <p class="about-text">
+              <strong>ArchiDigital La Paz</strong> nace con el objetivo de modernizar la gestión documental
+              y bibliotecaria en Bolivia mediante procesos tecnológicos innovadores. Somos un equipo
+              de archivistas, bibliotecólogos e ingenieros comprometidos con la preservación
+              del patrimonio informativo y documental de nuestro país.
+            </p>
+
+            <!-- Misión y Visión como artículos -->
+            <div class="row g-3 mt-2">
+              <article class="col-md-6">
+                <div class="mission-card">
+                  <div class="mission-icon">
+                    <i class="bi bi-bullseye"></i>
+                  </div>
+                  <h4>Misión</h4>
+                  <p>
+                    Brindar soluciones documentales integrales y accesibles que transformen
+                    la manera en que las instituciones bolivianas gestionan, conservan
+                    y difunden su información.
+                  </p>
+                </div>
+              </article>
+              <article class="col-md-6">
+                <div class="mission-card mission-card--green">
+                  <div class="mission-icon">
+                    <i class="bi bi-eye-fill"></i>
+                  </div>
+                  <h4>Visión</h4>
+                  <p>
+                    Ser la empresa líder en gestión documental e información digital
+                    de Bolivia, reconocida por la excelencia, innovación y compromiso
+                    con el patrimonio cultural e informativo.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <!-- Valores -->
+            <div class="about-values mt-4">
+              <span class="value-tag"><i class="bi bi-check-circle-fill me-1"></i>Profesionalismo</span>
+              <span class="value-tag"><i class="bi bi-check-circle-fill me-1"></i>Innovación</span>
+              <span class="value-tag"><i class="bi bi-check-circle-fill me-1"></i>Confidencialidad</span>
+              <span class="value-tag"><i class="bi bi-check-circle-fill me-1"></i>Calidad</span>
+              <span class="value-tag"><i class="bi bi-check-circle-fill me-1"></i>Compromiso</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN 5: FORMULARIO DE CONTACTO
+    ========================================== -->
+    <section id="contacto" class="contact-section py-6">
+      <div class="container">
+
+        <div class="section-header text-center mb-5">
+          <span class="section-badge section-badge--light">Contacto</span>
+          <h2 class="section-title">¿Listo para digitalizar <br />tu institución?</h2>
+          <p class="section-desc">
+            Completa el formulario y un especialista se comunicará contigo en menos de 24 horas.
+          </p>
+        </div>
+
+        <div class="row g-5 justify-content-center">
+
+          <!-- Formulario de contacto -->
+          <div class="col-lg-7">
+            <div class="contact-form-wrapper">
+              <form id="contactForm" novalidate>
+
+                <div class="row g-3">
+                  <!-- Campo: Nombre -->
+                  <div class="col-md-6">
+                    <div class="form-group-custom">
+                      <label for="nombre" class="form-label-custom">
+                        <i class="bi bi-person-fill me-1"></i>Nombre completo
+                        <span class="required">*</span>
+                      </label>
+                      <input type="text" class="form-control form-input-custom" id="nombre" name="nombre"
+                        placeholder="Ej. Juan Pérez" required />
+                    </div>
+                  </div>
+
+                  <!-- Campo: Correo electrónico -->
+                  <div class="col-md-6">
+                    <div class="form-group-custom">
+                      <label for="email" class="form-label-custom">
+                        <i class="bi bi-envelope-fill me-1"></i>Correo electrónico
+                        <span class="required">*</span>
+                      </label>
+                      <input type="email" class="form-control form-input-custom" id="email" name="email"
+                        placeholder="correo@ejemplo.com" required />
+                    </div>
+                  </div>
+
+                  <!-- Campo: Teléfono -->
+                  <div class="col-md-6">
+                    <div class="form-group-custom">
+                      <label for="telefono" class="form-label-custom">
+                        <i class="bi bi-telephone-fill me-1"></i>Teléfono / WhatsApp
+                      </label>
+                      <input type="tel" class="form-control form-input-custom" id="telefono" name="telefono"
+                        placeholder="+591 7X XXX XXX" />
+                    </div>
+                  </div>
+
+                  <!-- Campo: Institución -->
+                  <div class="col-md-6">
+                    <div class="form-group-custom">
+                      <label for="institucion" class="form-label-custom">
+                        <i class="bi bi-building me-1"></i>Institución / Empresa
+                      </label>
+                      <input type="text" class="form-control form-input-custom" id="institucion" name="institucion"
+                        placeholder="Nombre de tu institución" />
+                    </div>
+                  </div>
+
+                  <!-- Campo: Mensaje -->
+                  <div class="col-12">
+                    <div class="form-group-custom">
+                      <label for="mensaje" class="form-label-custom">
+                        <i class="bi bi-chat-text-fill me-1"></i>Mensaje / Descripción del proyecto
+                        <span class="required">*</span>
+                      </label>
+                      <textarea class="form-control form-input-custom" id="mensaje" name="mensaje" rows="5"
+                        placeholder="Describe brevemente tu proyecto, tipo de documentos, volumen estimado..." required></textarea>
+                    </div>
+                  </div>
+
+                  <!-- Botón enviar -->
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-submit w-100">
+                      <i class="bi bi-send-fill me-2"></i>Enviar Solicitud
+                    </button>
+                  </div>
+
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Información de contacto -->
+          <div class="col-lg-4">
+            <div class="contact-info-wrapper">
+              <h4 class="contact-info-title">Información de contacto</h4>
+              <ul class="contact-info-list">
+                <li>
+                  <div class="contact-info-icon">
+                    <i class="bi bi-geo-alt-fill"></i>
+                  </div>
+                  <div>
+                    <strong>Dirección</strong>
+                    <span>Zona Sopocachi, La Paz, Bolivia</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="contact-info-icon">
+                    <i class="bi bi-telephone-fill"></i>
+                  </div>
+                  <div>
+                    <strong>Teléfono</strong>
+                    <span>+591 77777777</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="contact-info-icon">
+                    <i class="bi bi-envelope-fill"></i>
+                  </div>
+                  <div>
+                    <strong>Correo</strong>
+                    <span>contacto@archidigital.bo</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="contact-info-icon">
+                    <i class="bi bi-clock-fill"></i>
+                  </div>
+                  <div>
+                    <strong>Horario</strong>
+                    <span>Lunes a Viernes: 8:00 – 18:00</span>
+                  </div>
+                </li>
+              </ul>
+
+              <!-- Redes sociales en sección de contacto -->
+              <div class="contact-social mt-4">
+                <h5>Síguenos en redes</h5>
+                <div class="d-flex gap-3 mt-2">
+                  <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"
+                    class="contact-social-btn facebook" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                  </a>
+                  <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"
+                    class="contact-social-btn instagram" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                  </a>
+                  <a href="https://wa.me/59177777777" target="_blank" rel="noopener noreferrer"
+                    class="contact-social-btn whatsapp-btn" aria-label="WhatsApp">
+                    <i class="bi bi-whatsapp"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       FOOTER — PIE DE PÁGINA
+  ========================================== -->
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="container">
+        <div class="row g-4">
+
+          <!-- Columna 1: Marca e información -->
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-brand">
+              <div class="d-flex align-items-center gap-2 mb-3">
+                <div class="brand-icon brand-icon--footer">
+                  <i class="bi bi-archive-fill"></i>
+                </div>
+                <div>
+                  <span class="brand-name text-white">ArchiDigital</span>
+                  <span class="brand-sub text-white-50">La Paz</span>
+                </div>
+              </div>
+              <p class="footer-desc">
+                Líderes en digitalización documental, gestión de archivos y
+                automatización de bibliotecas en Bolivia. Modernizamos el patrimonio
+                informativo de tu institución.
+              </p>
+              <!-- Redes sociales en el footer -->
+              <div class="footer-social d-flex gap-2 mt-3">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"
+                  class="footer-social-link" aria-label="Facebook">
+                  <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"
+                  class="footer-social-link" aria-label="Instagram">
+                  <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://wa.me/59177777777" target="_blank" rel="noopener noreferrer"
+                  class="footer-social-link footer-social-link--wa" aria-label="WhatsApp">
+                  <i class="bi bi-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna 2: Servicios -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="footer-col-title">Servicios</h5>
+            <ul class="footer-links">
+              <li><a href="#servicios">Digitalización</a></li>
+              <li><a href="#servicios">Gestión de Archivos</a></li>
+              <li><a href="#servicios">Catalogación</a></li>
+              <li><a href="#servicios">Automatización</a></li>
+              <li><a href="#servicios">Conservación</a></li>
+              <li><a href="#servicios">Capacitación</a></li>
+            </ul>
+          </div>
+
+          <!-- Columna 3: Navegación -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="footer-col-title">Navegación</h5>
+            <ul class="footer-links">
+              <li><a href="#inicio">Inicio</a></li>
+              <li><a href="#servicios">Servicios</a></li>
+              <li><a href="#catalogo">Catálogo</a></li>
+              <li><a href="#nosotros">Nosotros</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+
+          <!-- Columna 4: Contacto -->
+          <div class="col-lg-4 col-md-6">
+            <h5 class="footer-col-title">Contacto</h5>
+            <ul class="footer-contact-list">
+              <li>
+                <i class="bi bi-geo-alt-fill"></i>
+                <span>Zona Sopocachi, La Paz – Bolivia</span>
+              </li>
+              <li>
+                <i class="bi bi-telephone-fill"></i>
+                <a href="tel:+59177777777">+591 77777777</a>
+              </li>
+              <li>
+                <i class="bi bi-envelope-fill"></i>
+                <a href="mailto:contacto@archidigital.bo">contacto@archidigital.bo</a>
+              </li>
+              <li>
+                <i class="bi bi-whatsapp"></i>
+                <a href="https://wa.me/59177777777" target="_blank" rel="noopener noreferrer">WhatsApp directo</a>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Barra inferior del footer -->
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+          <p class="mb-0">
+            &copy; 2026 <strong>ArchiDigital La Paz</strong>. Todos los derechos reservados.
+          </p>
+          <p class="mb-0 text-white-50 small">
+            Zona Sopocachi, La Paz – Bolivia &nbsp;|&nbsp; contacto@archidigital.bo
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle (con Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script de comportamiento: navbar al hacer scroll + animaciones -->
+  <script>
+    // ── Navbar: cambia apariencia al hacer scroll ─────────────────────
+    const nav = document.getElementById('mainNav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // ── Smooth scroll para enlaces internos ───────────────────────────
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // Cerrar menú móvil si está abierto
+          const toggler = document.querySelector('.navbar-collapse');
+          if (toggler.classList.contains('show')) {
+            toggler.classList.remove('show');
+          }
+        }
+      });
+    });
+
+    // ── Animación de entrada con IntersectionObserver ─────────────────
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll(
+      '.service-card, .gallery-item, .mission-card, .contact-form-wrapper, .about-visual'
+    ).forEach(el => {
+      el.classList.add('fade-in');
+      observer.observe(el);
+    });
+
+    // ── Validación simple del formulario ─────────────────────────────
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const btn = this.querySelector('button[type="submit"]');
+      btn.innerHTML = '<i class="bi bi-check2-circle me-2"></i>¡Solicitud enviada!';
+      btn.classList.add('btn-success-state');
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.innerHTML = '<i class="bi bi-send-fill me-2"></i>Enviar Solicitud';
+        btn.classList.remove('btn-success-state');
+        btn.disabled = false;
+        this.reset();
+      }, 3000);
+    });
+  </script>
+
+</body>
+</html>
